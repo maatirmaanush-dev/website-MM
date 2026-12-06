@@ -71,7 +71,7 @@ export function createProductDetailPage(category: string) {
     console.log('Price display', adapted.priceDisplay)
 
     return (
-      <main className="min-h-screen bg-beige-50 pt-28 pb-32 sm:pb-40 px-6 lg:px-10">
+      <main className="min-h-screen bg-red-100 pt-28 pb-32 sm:pb-40 px-6 lg:px-10">
         {/* Product + breadcrumb schema. Nothing on these pages carried structured
             data before, so Google had no machine-readable price or availability. */}
         <script

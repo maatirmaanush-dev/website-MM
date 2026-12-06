@@ -11,10 +11,10 @@ export function Hero() {
   const common = { alt: HERO_ALT, fill: true, sizes: '100vw', priority: true }
   const {
     props: { srcSet: desktopSrcSet },
-  } = getImageProps({ ...common, src: '/images/hero/hero-head-f3.png' })
+  } = getImageProps({ ...common, src: '/images/hero/MASTHEAD-IMAGE-NEWW.png' })
   const {
     props: { style, ...mobileProps },
-  } = getImageProps({ ...common, src: '/images/hero/hero-head-mf2.png' })
+  } = getImageProps({ ...common, src: '/images/hero/ANDROID-PHONE-IMAGE.png' })
 
   return (
     <section className="relative lg:items-end lg:justify-start md:justify-center flex items-end justify-end overflow-hidden bg-earth-900">
@@ -34,7 +34,7 @@ export function Hero() {
       </div>
 
       {/* Vertically centred text block */}
-      <div className="absolute w-full inset-0 z-10 flex items-end lg:items-center pb-24 justify-start px-8 lg:px-14">
+      <div className="absolute w-full inset-0 z-10 flex items-end lg:items-center pb-24 justify-end px-8 lg:px-14">
         <div className="max-w-xl">
           {/* Eyebrow */}
           <p className="text-[10px] tracking-[0.35em] uppercase text-beige-50/50 font-sans mb-5">

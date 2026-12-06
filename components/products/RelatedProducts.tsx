@@ -85,7 +85,7 @@ export function RelatedProducts({
 
   return (
     <section className="mt-16 sm:mt-24 pt-16 border-t border-beige-200">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+      <div className="max-w-7xl mx-auto ">
         {related.length > 0 && (
           <>
             <p className="text-xs tracking-[0.25em] uppercase text-earth-500 font-sans mb-2">
@@ -94,7 +94,7 @@ export function RelatedProducts({
             <h2 className="font-serif text-2xl sm:text-3xl text-earth-900 mb-12">
               {heading}
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-14">
+            <div className="flex items-center justify-between">
               {related.map((p) => (
                 <ProductCard key={p.id} product={p} cta="know-more" />
               ))}
@@ -110,7 +110,7 @@ export function RelatedProducts({
             <p className="text-xs tracking-[0.25em] uppercase text-earth-500 font-sans mb-5">
               Explore other collections
             </p>
-            <ul className="flex flex-wrap gap-x-3 gap-y-3">
+            <ul className="flex gap-x-3 gap-y-3">
               {otherCollections.map((c) => (
                 <li key={c.path}>
                   <Link
