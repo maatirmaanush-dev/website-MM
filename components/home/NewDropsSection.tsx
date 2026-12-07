@@ -11,7 +11,7 @@ const ALL_CATEGORIES = [
   { label: 'Dresses',          href: '/contemporary-womens-wear',    dbCategory: 'Dresses',               image: '/images/categories/dress-main.png', pinnedImage: '/images/categories/dress-main.png', hovName: 'Festive Dresses' },
   { label: 'Kurtas',           href: '/kantha-embroidered-kurtas',   dbCategory: 'Kurtas',                image: '/images/categories/kurta-main.png', pinnedImage: '/images/categories/kurta-main.png', hovName: 'Festive Kurtas' },
   { label: 'Kaftans',          href: '/kaftans-for-women',           dbCategory: 'Kaftans',               image: '/images/categories/kaftan-main.png', pinnedImage: '/images/categories/kaftan-main.png', hovName: 'Festive Kaftans' },
-  { label: 'Limited Editions', href: '/limited-editions-clothing',   dbCategory: 'Limited Editions',      image: '/images/diwali/categories/limited-normal.png', pinnedImage: '/images/diwali/categories/limited-normal.png', hovName: 'Festive Limited Editions' },
+  { label: 'Limited Editions', href: '/limited-editions-clothing',   dbCategory: 'Limited Editions',      image: '/images/categories/lim-mainpng', pinnedImage: '/images/categories/lim-main.png', hovName: 'Festive Limited Editions' },
   { label: 'Skirts', href: '/skirts',   dbCategory: 'Skirts',      image: '/images/categories/skirt-main.png', pinnedImage: '/images/categories/skirt-main.png', hovName: 'Festive Skirts' },
 ]
 
